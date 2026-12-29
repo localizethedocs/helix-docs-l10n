@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-09-29 11:32:19 +0900",
-      "hash" : "ba40e547426b0f9896c8bdc699a4ab11f2b37dbc",
-      "title" : "jjdescription: use `@diff.delta.moved` for renames, like git-commit does (#16174)"
+      "date" : "2026-11-30 15:30:28 +0900",
+      "hash" : "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
+      "title" : "fix: close completion before applying a language server's workspace edit"
     }
   },
   "type" : "branch",
